@@ -12,9 +12,6 @@ body{
     line-height:1.6;
 }
 
-/* =========================
-   Navbar
-========================= */
 
 header{
     position:fixed;
@@ -56,15 +53,13 @@ nav ul li a:hover{
     color:#00adb5;
 }
 
-/* Active Navbar */
+
 
 nav ul li a.active{
     color:#00adb5;
 }
 
-/* =========================
-   Home Section
-========================= */
+
 
 .home{
     height:100vh;
@@ -90,7 +85,6 @@ nav ul li a.active{
     margin-bottom:25px;
 }
 
-/* Buttons */
 
 .home-buttons{
     display:flex;
@@ -121,9 +115,7 @@ nav ul li a.active{
     background:#222831;
 }
 
-/* =========================
-   Sections
-========================= */
+
 
 section{
     padding:100px 50px;
@@ -136,9 +128,7 @@ section h2{
     color:#00adb5;
 }
 
-/* =========================
-   Skills
-========================= */
+
 
 .skills-container{
     display:flex;
@@ -159,9 +149,7 @@ section h2{
     background:#00adb5;
 }
 
-/* =========================
-   Projects
-========================= */
+
 
 .projects-container{
     display:flex;
@@ -183,17 +171,13 @@ section h2{
     background:#1c1c1c;
 }
 
-/* =========================
-   Contact
-========================= */
+
 
 #contact p{
     margin:10px 0;
 }
 
-/* =========================
-   Footer
-========================= */
+
 
 footer{
     background:#000;
@@ -201,9 +185,7 @@ footer{
     padding:20px;
 }
 
-/* =========================
-   Responsive Design
-========================= */
+
 
 @media(max-width:768px){
 
@@ -261,9 +243,7 @@ footer{
     }
 
 }
-/* =========================
-   Social Links
-========================= */
+
 
 .social-links{
     margin-top:20px;
