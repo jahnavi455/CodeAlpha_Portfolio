@@ -1,7 +1,3 @@
-/* =========================
-   Active Navbar Link
-========================= */
-
 const sections = document.querySelectorAll("section");
 
 const navLinks = document.querySelectorAll("nav ul li a");
@@ -38,9 +34,6 @@ window.addEventListener("scroll", () => {
 
 });
 
-/* =========================
-   Scroll Animation
-========================= */
 
 const cards = document.querySelectorAll(
     ".skill-card, .project-card"
@@ -66,7 +59,6 @@ window.addEventListener("scroll", () => {
 
 });
 
-/* Initial Hidden State */
 
 cards.forEach((card) => {
 
